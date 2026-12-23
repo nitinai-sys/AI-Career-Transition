@@ -32,5 +32,6 @@ class Main {
             {  
         System.out.println("Obesity");
             } 
+            scan.close();
     }
 }
